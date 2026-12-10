@@ -5,7 +5,6 @@ export const C = {
   groom: 'Abdul Qadeer Khan',
   brideShort: 'Zainab',
   groomShort: 'Abdul Qadeer',
-  credit: 'MuhammadIbrahim',
   musicUrl: '', // optional .mp3 link; blank = built-in soft melody
   event: {
     id: 'nikkah',

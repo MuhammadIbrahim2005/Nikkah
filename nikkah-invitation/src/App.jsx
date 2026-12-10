@@ -53,7 +53,6 @@ export default function App() {
 
       <footer className="foot">
         <p className="jz">JazakAllah Khair — we look forward to celebrating with you.</p>
-        <p className="cp">© {E.year} All rights reserved by {C.credit}</p>
       </footer>
 
       {open && (
